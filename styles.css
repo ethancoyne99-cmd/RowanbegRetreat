@@ -9,7 +9,7 @@
 .lora {
   font-family: "Lora", serif;
   font-optical-sizing: auto;
-  font-weight: <weight>;
+  font-weight: normal;
   font-style: normal;
 }
 /* Desktop (768px and wider): hide the extra mobile items inside the logo menu */
