@@ -1,0 +1,214 @@
+.site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000; /* Keeps the nav and dropdown menus clickable above the carousel */
+}
+
+/* Desktop (768px and wider): hide the extra mobile items inside the logo menu */
+@media (min-width: 768px) {
+  .mobile-only-item {
+    display: none;
+  }
+}
+
+/* Mobile (under 768px): hide the outer nav links and centre the logo dropdown */
+@media (max-width: 767.98px) {
+  .desktop-only-link {
+    display: none;
+  }
+
+  .logo-dropdown-menu.show {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    text-align: center;
+    min-width: 240px;
+    margin-top: 8px;
+  }
+}
+
+@font-face {
+  font-family: 'Sophia Bella';
+  src: url('./fonts/Sophia\ Bella.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+body{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+body.central {
+  text-align: center;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.square-grid {
+  display: grid;
+  /* 3 equal columns on desktop & tablet */
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+.square-item {
+  aspect-ratio: 1 / 1;
+  overflow: hidden; 
+}
+.square-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.4s ease;
+}
+.square-item:hover img {
+  transform: scale(1.06);
+}
+@media (max-width: 768px) {
+  .square-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.grid-container {
+  display: grid;
+  width: 100%;
+  height: 50vh;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+}
+/* Locks all carousels to full-width 16:10 */
+.carousel,
+.carousel-inner,
+.carousel-item {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.grid-container .item {
+  min-width: 0;      
+  min-height: 0;
+  overflow: hidden; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid-container .item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+#myCarousel {
+  width: fit-content;
+  max-width: 100%; 
+}
+.carousel-img {
+  width: auto;
+  height: auto;
+  
+  max-width: 90vw;   
+  max-height: 80vh;  
+}
+
+@media (min-width: 1200px) {
+  .carousel-img {
+    max-width: 1000px; 
+    max-height: 600px; 
+  }
+}
+.custom-carousel {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 2rem auto; 
+}
+.custom-carousel .carousel-item img {
+  height: 30vh;       
+  width: auto;        
+  max-width: 90vw;    
+  object-fit: contain;
+}
+#carouselMultiple {
+  width: 100%;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+#carouselMultiple .carousel-inner {
+  width: fit-content;
+  max-width: 100%;
+}
+#carouselMultiple .carousel-item img {
+  height: 30vh;
+  width: auto;
+  max-width: 90vw;
+  object-fit: contain;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(-45deg, rgb(210,200,176),rgb(180,175,147), rgb(147,144,113));
+  background-size: 400% 400%;
+  animation: waveShift 3s ease-in-out infinite;
+}
+@keyframes waveShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+:root,
+[data-bs-theme="light"] {
+  --bs-body-color: rgb(63,61,60);
+  --bs-link-color: rgb(63, 61, 60);
+  --bs-link-color-rgb: 63, 61, 60;
+  --bs-link-hover-color: rgb(30, 29, 28);
+  --bs-link-hover-color-rgb: 30, 29, 28;
+  --bs-link-decoration: none;
+}
+a,
+.nav-link,
+.dropdown-item {
+  color: rgb(63, 61, 60) !important;
+  text-decoration: none !important;
+}
+a:hover,
+.nav-link:hover,
+.dropdown-item:hover {
+  color: rgb(20, 20, 20) !important;
+  text-decoration: none !important;
+}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+hr {
+  border: none;
+  height: 8px;
+  color: #333; 
+  background-color: #333;  
+}
+.cursive{
+  font-family: 'Sophia Bella', cursive;
+}
+.fwBold{
+  font-weight: 550;
+}
