@@ -30,10 +30,11 @@
 
 @font-face {
   font-family: 'Sophia Bella';
-  src: url('./fonts/Sophia\ Bella.ttf') format('truetype');
+  src: url('./fonts/SophiaBella.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
+
 body{
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
