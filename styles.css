@@ -6,6 +6,12 @@
   z-index: 1000; /* Keeps the nav and dropdown menus clickable above the carousel */
 }
 
+.lora {
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
 /* Desktop (768px and wider): hide the extra mobile items inside the logo menu */
 @media (min-width: 768px) {
   .mobile-only-item {
