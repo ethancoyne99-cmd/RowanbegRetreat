@@ -1,9 +1,21 @@
 .site-header {
-  position: absolute;
+  position: fixed; /* Keeps header locked to the top on scroll */
   top: 0;
   left: 0;
   width: 100%;
-  z-index: 1000; /* Keeps the nav and dropdown menus clickable above the carousel */
+  padding-top: 1.2rem;    /* 20% larger than Bootstrap's py-3 (1rem) */
+  padding-bottom: 1.2rem;
+  z-index: 1000;
+}
+
+/* Increases link text and spacing by 20% */
+.site-header .nav-link {
+  font-size: 1.2rem;
+  padding: 0.6rem 1.2rem;
+}
+
+.site-header .dropdown-item {
+  font-size: 1.15rem;
 }
 
 .lora {
@@ -12,6 +24,7 @@
   font-weight: normal;
   font-style: normal;
 }
+
 /* Desktop (768px and wider): hide the extra mobile items inside the logo menu */
 @media (min-width: 768px) {
   .mobile-only-item {
@@ -41,13 +54,35 @@
   font-style: normal;
 }
 
-body{
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-}
-body.central {
-  text-align: center;
+body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
+
+.central {
+  text-align: center;
+}
+
+/* Default images keep their natural aspect ratio */
+img {
+  height: auto;
+}
+
+/* Only elements/images with class="square" are locked to 1:1 */
+.square {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  overflow: hidden;
+}
+
+.square img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
 .square-grid {
   display: grid;
   /* 3 equal columns on desktop & tablet */
@@ -55,11 +90,15 @@ body.central {
   gap: 10px;
   width: 100%;
 }
-.square-item {
+
+.square-grid .square,
+.square-item.square {
   aspect-ratio: 1 / 1;
   overflow: hidden; 
 }
-.square-item img {
+
+.square-grid .square img,
+.square-item.square img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -67,14 +106,18 @@ body.central {
   display: block;
   transition: transform 0.4s ease;
 }
-.square-item:hover img {
+
+.square-grid .square:hover img,
+.square-item.square:hover img {
   transform: scale(1.06);
 }
+
 @media (max-width: 768px) {
   .square-grid {
     grid-template-columns: 1fr;
   }
 }
+
 .grid-container {
   display: grid;
   width: 100%;
@@ -82,6 +125,7 @@ body.central {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-template-rows: repeat(2, minmax(0, 1fr));
 }
+
 /* Locks all carousels to full-width 16:10 */
 .carousel,
 .carousel-inner,
@@ -122,10 +166,10 @@ body.central {
   width: fit-content;
   max-width: 100%; 
 }
+
 .carousel-img {
   width: auto;
   height: auto;
-  
   max-width: 90vw;   
   max-height: 80vh;  
 }
@@ -136,17 +180,20 @@ body.central {
     max-height: 600px; 
   }
 }
+
 .custom-carousel {
   width: fit-content;
   max-width: 100%;
   margin: 0 auto 2rem auto; 
 }
+
 .custom-carousel .carousel-item img {
   height: 30vh;       
   width: auto;        
   max-width: 90vw;    
   object-fit: contain;
 }
+
 #carouselMultiple {
   width: 100%;
   margin: 2rem auto;
@@ -154,16 +201,19 @@ body.central {
   flex-direction: column;
   align-items: center; 
 }
+
 #carouselMultiple .carousel-inner {
   width: fit-content;
   max-width: 100%;
 }
+
 #carouselMultiple .carousel-item img {
   height: 30vh;
   width: auto;
   max-width: 90vw;
   object-fit: contain;
 }
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -171,6 +221,7 @@ body {
   background-size: 400% 400%;
   animation: waveShift 3s ease-in-out infinite;
 }
+
 @keyframes waveShift {
   0% {
     background-position: 0% 50%;
@@ -182,6 +233,7 @@ body {
     background-position: 0% 50%;
   }
 }
+
 :root,
 [data-bs-theme="light"] {
   --bs-body-color: rgb(63,61,60);
@@ -191,19 +243,22 @@ body {
   --bs-link-hover-color-rgb: 30, 29, 28;
   --bs-link-decoration: none;
 }
+
 a,
 .nav-link,
 .dropdown-item {
   color: rgb(63, 61, 60) !important;
   text-decoration: none !important;
 }
+
 a:hover,
 .nav-link:hover,
 .dropdown-item:hover {
   color: rgb(20, 20, 20) !important;
   text-decoration: none !important;
 }
-body{
+
+body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -213,9 +268,52 @@ hr {
   color: #333; 
   background-color: #333;  
 }
-.cursive{
+
+.cursive {
   font-family: 'Sophia Bella', cursive;
 }
-.fwBold{
+
+.fwBold {
   font-weight: 550;
+}
+
+.hero-split {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero-split-media,
+.hero-split-text {
+  width: 100%;
+  min-width: 0;
+}
+
+.hero-split-media img {
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .hero-split {
+    flex-direction: row;
+  }
+
+  .hero-split-media,
+  .hero-split-text {
+    flex: 1 1 50%;
+  }
+}
+@media (min-width: 576px) {
+  .hero-split {
+    flex-direction: row;
+  }
+
+  .hero-split-media,
+  .hero-split-text {
+    flex: 1 1 50%;
+  }
 }
