@@ -7,13 +7,10 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link href="./styles.css" rel="stylesheet">
 </head>
-<body class="lora">
-<header class="d-flex bg-transparent flex-column align-items-center py-3 mb-4 border-bottom">
-  <a href="/index.html" class="d-flex align-items-center justify-content-center mb-3 text-decoration-none">
-    <img src="./assets/Logo.png" style="max-height: 150px;" alt="Rowanbeg Logo">
-  <hr></a>
-  <ul class="nav justify-content-center bg-transparent">
-    <li class="nav-item dropdown">
+<body class="lora central">
+<header style="padding: 6pt;" class="site-header d-flex bg-transparent flex-column align-items-center">
+  <ul class="nav justify-content-center align-items-end bg-transparent">
+    <li class="nav-item dropdown desktop-only-link">
       <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">Stay</a>
       <ul class="dropdown-menu">
         <li><a class="dropdown-item" href="./lakeView.html">Lake View</a></li>
@@ -21,7 +18,7 @@
         <li><a class="dropdown-item" href="./skyView.html">Sky View</a></li>
       </ul>
     </li>
-    <li class="nav-item dropdown">
+    <li class="nav-item dropdown desktop-only-link">
       <a href="#" class="nav-link dropdown-toggle active bg-transparent" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">Explore</a>
       <ul class="dropdown-menu">
         <li><a class="dropdown-item" href="./rowanbegGrounds.html">Rowanbeg Grounds</a></li>
@@ -30,36 +27,135 @@
       </ul>
     </li>
     <li class="nav-item dropdown">
-      <a href="#" class="nav-link dropdown-toggle active bg-transparent" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">Rowanbeg</a>
-      <ul class="dropdown-menu">
+      <a href="#" class="nav-link active bg-transparent p-0 mx-2" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">
+        <img src="./assets/Logo.png" alt="Rowanbeg" style="max-height: 114px; width: auto; display: block;">
+      </a>
+      <ul class="dropdown-menu logo-dropdown-menu">
         <li><a class="dropdown-item" href="./index.html">Home</a></li>
+        <li class="mobile-only-item"><hr class="dropdown-divider"></li>
+        <li class="mobile-only-item"><h6 class="dropdown-header">Stay</h6></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./lakeView.html">Lake View</a></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./mountainView.html">Mountain View</a></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./skyView.html">Sky View</a></li>
+        <li class="mobile-only-item"><hr class="dropdown-divider"></li>
+        <li class="mobile-only-item"><h6 class="dropdown-header">Explore</h6></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./rowanbegGrounds.html">Rowanbeg Grounds</a></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./renvylePeninsula.html">Renvyle</a></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./Connemara.html">Connemara</a></li>
+        <li class="mobile-only-item"><hr class="dropdown-divider"></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./ourStory.html">Our Story</a></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./gallery.html">Gallery</a></li>
         <li><a class="dropdown-item" href="./faq.html">Frequently Asked Questions</a></li>
         <li><a class="dropdown-item" href="./termsConditions.html">Terms and Conditions</a></li>
       </ul>
-    </li>    <li class="nav-item"><a href="./ourStory.html" class="nav-link">Our Story</a></li>
-    <li class="nav-item"><a href="./gallery.html" class="nav-link">Gallery</a></li>
+    </li>
+    <li class="nav-item desktop-only-link"><a href="./ourStory.html" class="nav-link">Our Story</a></li>
+    <li class="nav-item desktop-only-link"><a href="./gallery.html" class="nav-link">Gallery</a></li>
   </ul>
 </header>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<section class="container pb-5" style="padding-top: 150px;">
+  <div class="hero-split">
+    <div class="hero-split-media">
+      <img src="./assets/Lake View Apt Photos/10.jpg" class="d-block w-100 rounded" alt="Lake View Apartment" loading="lazy">
+    </div>
+    <div class="hero-split-text">
+      <h1 style="text-align: left;" class="fs-4xl fw-bold fg-emphasis-inverse lh-1 mb-3">Your Own Little Haven in Connemara</h1>
+      <p style="text-align: left;" class="fs-lg fw-light">Warm, cosy and beautifully modern, the apartment is the perfect place to slow down, settle in and lose yourself in the ever-changing views. Here, time seems to drift by, inviting you to simply sit back, relax and enjoy the moment.</p>
+      <div class="d-grid gap-2 md:d-flex md:justify-content-start">
+<a href="https://www.airbnb.ie/rooms/1003763296492490785?source_impression_id=p3_1796385935_P3gEOLQEd8aO4lf0" target="_blank" rel="noopener noreferrer" style="text-decoration: none;"><button type="button" class="btn-outline theme-secondary btn-lg px-4">AirBNB</button>
+</a>
+<a href="https://www.booking.com/hotel/ie/rowan-beg-retreat.html?chal_t=1796385995981&force_referer=https%3A%2F%2Fwww.google.com%2F" target="_blank" rel="noopener noreferrer" style="text-decoration: none;"><button type="button" class="btn-outline theme-secondary btn-lg px-4">Booking.com</button>
+</a>
+      </div>
+    </div>
+  </div>
+</section>
+  <p>On a sunny day, throw open the doors and let the outdoors in, breathing in the fresh Connemara air. On a wild and stormy day, curl up beside the fire, listen to the rain and watch the ever-changing landscape unfold beyond the windows.</p>
+<hr>
+<div id="carouselExample" class="carousel carousel-overlay slide">
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active">
+      <img src="./assets/Lake View Apt Photos/15.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/Lake View Apt Photos/2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/Lake View Apt Photos/17.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <div class="carousel-overlay-controls">
+    <div>
+      <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+  </div>
+</div>
+<p>Warm, cosy and beautifully modern, the apartment is the perfect place to slow down, settle in and lose yourself in the ever-changing views. Here, time seems to drift by, inviting you to simply sit back, relax and enjoy the moment.</p>
+<p>Whether you spend your days exploring the coastline and mountains or simply watching the changing light from the comfort of your apartment, Rowan Beg is somewhere to truly switch off, recharge and feel at home.</p>
+<hr>
+<div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; padding: 20px; width: 100%; box-sizing: border-box;">
+  <img src="./assets/Lake View Apt Photos/1.jpg" alt="Lake View Apartment 1" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/2.jpg" alt="Lake View Apartment 2" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/10.jpg" alt="Lake View Apartment 10" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/11.jpg" alt="Lake View Apartment 11" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/12.jpg" alt="Lake View Apartment 12" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/13.jpg" alt="Lake View Apartment 13" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/14.jpg" alt="Lake View Apartment 14" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/15.jpg" alt="Lake View Apartment 15" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/16.jpg" alt="Lake View Apartment 16" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/17.jpg" alt="Lake View Apartment 17" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/18.jpg" alt="Lake View Apartment 18" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+  <img src="./assets/Lake View Apt Photos/19.jpg" alt="Lake View Apartment 19" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; display: block; margin: 0;">
+</div>
+<p>Designed with comfort and relaxation in mind, the apartment features radiant underfloor heating throughout, beautiful vaulted ceilings in the living area and vast expanses of glass that bring the spectacular views right into your living space.</p>
+<p>Designed with comfort and relaxation in mind, the apartment features radiant underfloor heating throughout, beautiful vaulted ceilings in the living area and vast expanses of glass that bring the spectacular views right into your living space.</p><hr>
+<h5 class="fwBold">A little luxury, a lot of tranquillity, and the freedom to simply be.</h5>
+<h6>LAKE VIEW AMENITIES:</h6>
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 40px;">
+  <ul style="text-align: left; margin: 0;">
+    <li>Vaulted Ceilings</li>
+    <li>Underfloor Heating</li>
+    <li>Enclosed Private Patio</li>
+    <li>Electric Fireplace</li>
+    <li>Fibre Broadband</li>
+    <li>Smart TV</li>
+    <li>Fully Foam King Mattress</li>
+    <li>Dishwasher</li></ul>
+  <ul style="text-align: left; margin: 0;">
+    <li>Kettle</li>
+    <li>Fridge</li>
+    <li>Oven</li>
+    <li>Hob</li>
+    <li>Hairdryer</li>
+    <li>Clothes Steamer</li>
+    <li>Free Parking</li></ul></div>
+<hr>
+<h5 class="fwBold">Perfectly placed for exploring Connemara</h5>
+<p>While Rowan Beg feels wonderfully tucked away from the world, some of Connemara's most beautiful places are just a short distance away:</p>
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 20px;">
+  <ul style="text-align: left; margin: 0;">
+    <li>Tully Village – 1 km</li>
+    <li>Tully Pier – 2.1 km</li>
+    <li>Renvyle Beach – 2.4 km</li>
+    <li>Tullycross Village – 2.5 km</li>
+    <li>Connemara National Park – 7 km</li>
+    <li>Kylemore Abbey – 8.9 km</li>
+    <li>Clifden – 20 km</li>
+  </ul>
+  <img src="./assets/Lake View Apt Photos/1.jpg" alt="Map of the Area" style="max-width: 200px; aspect-ratio: 4 / 3; object-fit: cover; flex-shrink: 0;"/></div>
+<p>Whether you spend your days exploring the coastline and mountains or simply watching the changing light from the comfort of your apartment, Rowan Beg is somewhere to truly switch off, recharge and feel at home.</p>
  <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
   <p class="col-md-4 mb-0 text-body-secondary">© 2026 Rowanbeg</p>
   <a href="/index.html" class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 text-decoration-none" aria-label="Rowanbeg Home">

@@ -8,12 +8,9 @@
     <link href="./styles.css" rel="stylesheet">
 </head>
 <body class="central lora">
-<header class="d-flex bg-transparent flex-column align-items-center py-3 mb-4 border-bottom">
-  <a href="/index.html" class="d-flex align-items-center justify-content-center mb-3 text-decoration-none">
-    <img src="./assets/Logo.png" style="max-height: 150px;" alt="Rowanbeg Logo">
-  <hr></a>
-  <ul class="nav justify-content-center bg-transparent">
-    <li class="nav-item dropdown">
+<header class="site-header d-flex bg-transparent flex-column align-items-center">
+  <ul class="nav justify-content-center align-items-end bg-transparent">
+    <li class="nav-item dropdown desktop-only-link">
       <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">Stay</a>
       <ul class="dropdown-menu">
         <li><a class="dropdown-item" href="./lakeView.html">Lake View</a></li>
@@ -21,7 +18,7 @@
         <li><a class="dropdown-item" href="./skyView.html">Sky View</a></li>
       </ul>
     </li>
-    <li class="nav-item dropdown">
+    <li class="nav-item dropdown desktop-only-link">
       <a href="#" class="nav-link dropdown-toggle active bg-transparent" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">Explore</a>
       <ul class="dropdown-menu">
         <li><a class="dropdown-item" href="./rowanbegGrounds.html">Rowanbeg Grounds</a></li>
@@ -30,15 +27,30 @@
       </ul>
     </li>
     <li class="nav-item dropdown">
-      <a href="#" class="nav-link dropdown-toggle active bg-transparent" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">Rowanbeg</a>
-      <ul class="dropdown-menu">
+      <a href="#" class="nav-link active bg-transparent p-0 mx-2" data-bs-toggle="dropdown" aria-expanded="false" aria-current="page">
+        <img src="./assets/Logo.png" alt="Rowanbeg" style="max-height: 114px; width: auto; display: block;">
+      </a>
+      <ul class="dropdown-menu logo-dropdown-menu">
         <li><a class="dropdown-item" href="./index.html">Home</a></li>
+        <li class="mobile-only-item"><hr class="dropdown-divider"></li>
+        <li class="mobile-only-item"><h6 class="dropdown-header">Stay</h6></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./lakeView.html">Lake View</a></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./mountainView.html">Mountain View</a></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./skyView.html">Sky View</a></li>
+        <li class="mobile-only-item"><hr class="dropdown-divider"></li>
+        <li class="mobile-only-item"><h6 class="dropdown-header">Explore</h6></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./rowanbegGrounds.html">Rowanbeg Grounds</a></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./renvylePeninsula.html">Renvyle</a></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./Connemara.html">Connemara</a></li>
+        <li class="mobile-only-item"><hr class="dropdown-divider"></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./ourStory.html">Our Story</a></li>
+        <li class="mobile-only-item"><a class="dropdown-item" href="./gallery.html">Gallery</a></li>
         <li><a class="dropdown-item" href="./faq.html">Frequently Asked Questions</a></li>
         <li><a class="dropdown-item" href="./termsConditions.html">Terms and Conditions</a></li>
       </ul>
-    </li>    
-    <li class="nav-item"><a href="./ourStory.html" class="nav-link">Our Story</a></li>
-    <li class="nav-item"><a href="./gallery.html" class="nav-link">Gallery</a></li>
+    </li>
+    <li class="nav-item desktop-only-link"><a href="./ourStory.html" class="nav-link">Our Story</a></li>
+    <li class="nav-item desktop-only-link"><a href="./gallery.html" class="nav-link">Gallery</a></li>
   </ul>
 </header>
 
