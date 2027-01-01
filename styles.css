@@ -359,5 +359,25 @@ hr {
 .dropdown:focus-within .dropdown-content {
   display: block;
 }
+ #carouselStackedBottom {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    /* Floor at 40vh (mobile), smooth 16:9 ramp in between, ceiling at 75vh (desktop) */
+    height: clamp(40vh, 56.25vw, 75vh);
+    overflow: hidden;
+  }
 
-}
+  #carouselStackedBottom .carousel-inner,
+  #carouselStackedBottom .carousel-item {
+    width: 100%;
+    height: 100%;
+  }
+
+  #carouselStackedBottom img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+    display: block;
+  }}
