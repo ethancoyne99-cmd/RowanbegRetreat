@@ -316,4 +316,48 @@ hr {
   .hero-split-text {
     flex: 1 1 50%;
   }
+.vh75{
+  max-height: 75vh;
+}
+.carousel-icon-next,
+.carousel-icon-prev {
+  width: 5vw;
+  height: 5vw;
+}
+/* Anchor the dropdown menu to the "Stay" container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Hide the submenu by default */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgb(189, 174, 131);
+  min-width: 160px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+}
+
+/* Style the dropdown links */
+.dropdown-content a {
+  display: block;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.dropdown-content a:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Show on hover (desktop) AND on click/focus (mobile & keyboard) */
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+  display: block;
+}
+
 }
