@@ -57,7 +57,6 @@
     <li class="nav-item desktop-only-link"><a href="./gallery.html" class="nav-link">Gallery</a></li>
   </ul>
 </header>
-
 <div id="carouselStackedBottom" class="carousel slide">
   <div class="carousel-inner">
     <div class="carousel-item active vh75">
@@ -72,26 +71,29 @@
     <div class="carousel-item vh75">
       <img src="./assets/Website Banners/Banner 4.jpg" class="d-block w-100" alt="Lounge">
     </div>
-        <div class="carousel-item vh75">
+    <div class="carousel-item vh75">
       <img src="./assets/Website Banners/Banner 5.jpg" class="d-block w-100" alt="Lounge">
     </div>
-        <div class="carousel-item vh75">
+    <div class="carousel-item vh75">
       <img src="./assets/Website Banners/Banner 6.jpg" class="d-block w-100" alt="Lounge">
     </div>
   </div>
+</div> <!-- <-- Properly closes #carouselStackedBottom -->
+
+<!-- Using your theme's original 'btn-icon' class that already renders visibly -->
+<div class="d-flex w-100 mt-2">
+  <button class="btn-icon btn-lg border-0 bg-transparent shadow-none w-50 rounded-0" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="prev" style="font-size: 1.5rem; line-height: 1;">
+    <span aria-hidden="true">&larr;</span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+
+  <button class="btn-icon btn-lg border-0 bg-transparent shadow-none w-50 rounded-0" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="next" style="font-size: 1.5rem; line-height: 1;">
+    <span aria-hidden="true">&rarr;</span>
+    <span class="visually-hidden">Next</span>
+  </button>
 </div>
-  <div>
-    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="prev">
-      <span class="carousel-icon-prev" aria-hidden="true"></span>
-      <span class="visually-hidden">Previous</span>
-    </button>
-    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="next">
-      <span class="carousel-icon-next" aria-hidden="true"></span>
-      <span class="visually-hidden">Next</span>
-    </button>
-  </div>
 </div>
-  <hr>
+<hr>
 </div>
 <div class="grid-container">
   <div class="item"><img src="./assets/Mountain View Apt Photos/34.jpg" alt="Rowanbeg"></div>
@@ -105,52 +107,53 @@
 </div>
 <hr>
 <div id="carouselMultiple" class="carousel slide" data-bs-ends="stop">
-  <div class="d-flex justify-content-center align-items-center gap-4 mb-2">
-    <h5 class="mb-0" style="font-family: 'Sophia Bella', cursive;">Reviews</h5>
-    <div>
-      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
-        <span class="carousel-icon-prev" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
-      </button>
-      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
-        <span class="carousel-icon-next" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-      </button>
-    </div>
+  <div class="d-flex align-items-center w-100 mb-2">
+<div class="d-flex align-items-center w-100 mb-2">
+  <button class="btn border-0 p-0 flex-grow-1 d-flex justify-content-center align-items-center" type="button" data-bs-target="#carouselMultiple" data-bs-slide="prev" style="font-size: 1.5rem; line-height: 1;">
+    <span aria-hidden="true">&larr;</span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <h5 class="mb-0 px-3" style="font-family: 'Sophia Bella', cursive;">Reviews</h5>
+  <button class="btn border-0 p-0 flex-grow-1 d-flex justify-content-center align-items-center" type="button" data-bs-target="#carouselMultiple" data-bs-slide="next" style="font-size: 1.5rem; line-height: 1;">
+    <span aria-hidden="true">&rarr;</span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
   </div>
   <div class="carousel-inner">
-    <div class="carousel-item active  vh75">
-      <img src="./assets/Reviews/Review 1.jpg" class="d-block mx-auto" alt="...">
-    </div>
-    <div class="carousel-item  vh75">
-      <img src="./assets/Reviews/Review 2.jpg" class="d-block mx-auto" alt="...">
-    </div>
-    <div class="carousel-item  vh75">
-      <img src="./assets/Reviews/Review 3.jpg" class="d-block mx-auto" alt="...">
+    <div class="carousel-item active vh75">
+      <img src="./assets/Reviews/Review 1.jpg" class="d-block mx-auto img-fluid mh-100" alt="Review 1">
     </div>
     <div class="carousel-item vh75">
-      <img src="./assets/Reviews/Review 4.jpg" class="d-block mx-auto" alt="...">
+      <img src="./assets/Reviews/Review 2.jpg" class="d-block mx-auto img-fluid mh-100" alt="Review 2">
     </div>
     <div class="carousel-item vh75">
-      <img src="./assets/Reviews/Review 5.jpg" class="d-block mx-auto" alt="...">
+      <img src="./assets/Reviews/Review 3.jpg" class="d-block mx-auto img-fluid mh-100" alt="Review 3">
     </div>
     <div class="carousel-item vh75">
-      <img src="./assets/Reviews/Review 6.jpg" class="d-block mx-auto" alt="...">
+      <img src="./assets/Reviews/Review 4.jpg" class="d-block mx-auto img-fluid mh-100" alt="Review 4">
     </div>
     <div class="carousel-item vh75">
-      <img src="./assets/Reviews/Review 7.jpg" class="d-block mx-auto" alt="...">
+      <img src="./assets/Reviews/Review 5.jpg" class="d-block mx-auto img-fluid mh-100" alt="Review 5">
     </div>
     <div class="carousel-item vh75">
-      <img src="./assets/Reviews/Review 8.jpg" class="d-block mx-auto" alt="...">
+      <img src="./assets/Reviews/Review 6.jpg" class="d-block mx-auto img-fluid mh-100" alt="Review 6">
     </div>
     <div class="carousel-item vh75">
-      <img src="./assets/Reviews/Review 9.jpg" class="d-block mx-auto" alt="...">
+      <img src="./assets/Reviews/Review 7.jpg" class="d-block mx-auto img-fluid mh-100" alt="Review 7">
     </div>
     <div class="carousel-item vh75">
-      <img src="./assets/Reviews/Review 10.jpg" class="d-block mx-auto" alt="...">
+      <img src="./assets/Reviews/Review 8.jpg" class="d-block mx-auto img-fluid mh-100" alt="Review 8">
     </div>
-
+    <div class="carousel-item vh75">
+      <img src="./assets/Reviews/Review 9.jpg" class="d-block mx-auto img-fluid mh-100" alt="Review 9">
+    </div>
+    <div class="carousel-item vh75">
+      <img src="./assets/Reviews/Review 10.jpg" class="d-block mx-auto img-fluid mh-100" alt="Review 10">
+    </div>
   </div>
+
+</div>
 </div>
 <hr>
 <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
